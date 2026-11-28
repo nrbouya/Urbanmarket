@@ -5,7 +5,7 @@
 # MAGIC
 # MAGIC Ce notebook :
 # MAGIC 1. crée les 3 zones du lake : les schémas `bronze`, `silver`, `gold` ;
-# MAGIC 2. génère les 6 fichiers sources d'UrbanMarket (même script et même graine 731 que le kit du prof) ;
+# MAGIC 2. génère les 6 fichiers sources d'UrbanMarket  ;
 # MAGIC 3. les dépose **sans modification** dans la zone bronze, au chemin conventionnel :
 # MAGIC    `<source>/<entité>/ingestion_date=AAAA-MM-JJ/<entité>_<horodatage>.<ext>` ;
 # MAGIC 4. écrit un **manifeste** (lignes + empreinte md5 de chaque fichier).
